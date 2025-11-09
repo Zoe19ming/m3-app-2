@@ -11,5 +11,5 @@ class Approach3(Approach3Template):
 
   def outlined_button_1_click(self, **event_args):
     """This method is called when the button is clicked"""
-    open_form('Form1')
+    open_form('Home')
     pass

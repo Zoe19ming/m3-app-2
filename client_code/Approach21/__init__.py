@@ -17,4 +17,4 @@ class Approach21(Approach21Template):
 
   def returntohome_click(self, **event_args):
     """This method is called when the button is clicked"""
-    open_form('Form1')
+    open_form('Home')

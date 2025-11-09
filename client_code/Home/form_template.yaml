@@ -12,7 +12,7 @@ components:
   type: Label
 - layout_properties: {slot: nav-right}
   name: Name
-  properties: {text: 'Shiao Xu, Ziqi Zhou, Ruiming Tang'}
+  properties: {background: '', font_size: 18, foreground: 'theme:Secondary', text: 'Shiao Xu, Ziqi Zhou, Ruiming Tang'}
   type: Label
 - components:
   - components:
@@ -56,7 +56,7 @@ components:
     - event_bindings: {click: app2part1_click}
       layout_properties: {}
       name: app2part1
-      properties: {text: Part 1. Brain Region Atrophy Analysis}
+      properties: {text: 'Part 1: Brain Region Atrophy Analysis'}
       type: Button
     - event_bindings: {click: app2part2_click}
       layout_properties: {}
@@ -75,7 +75,7 @@ components:
       - event_bindings: {click: button_app3_click}
         layout_properties: {}
         name: button_app3
-        properties: {text: ECG Data analysis page}
+        properties: {text: ECG Data Analysis}
         type: Button
       name: linear_panel_4
       properties: {}

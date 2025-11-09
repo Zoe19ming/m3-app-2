@@ -55,3 +55,7 @@ class Form2(Form2Template):
     self.columns = [{"title":"A","data_key":"A"},{"title":"B","data_key":"B"}]
     self.items = [{"A": 1, "B": 2}, {"A": 3, "B": 4}]
     pass
+
+  def returntohome_click(self, **event_args):
+    """This method is called when the button is clicked"""
+    open_form('Home')

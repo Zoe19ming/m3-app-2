@@ -5,6 +5,7 @@ components:
     align: left
     bold: true
     font_size: 22
+    foreground: theme:Primary
     role: title
     text: |-
       Approach 2
