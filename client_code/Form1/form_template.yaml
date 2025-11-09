@@ -53,14 +53,14 @@ components:
         role: [title, headline]
         text: 'Approach 2: MRI data'
       type: Label
-    - event_bindings: {click: part1_click}
+    - event_bindings: {click: app2part1_click}
       layout_properties: {}
-      name: part1
+      name: app2part1
       properties: {text: Part 1. Brain Region Atrophy Analysis}
       type: Button
-    - event_bindings: {click: part2_click}
+    - event_bindings: {click: app2part2_click}
       layout_properties: {}
-      name: part2
+      name: app2part2
       properties: {text: Part 2： Predicting Brain Region Atrophy from Diabetes}
       type: Button
     - components:

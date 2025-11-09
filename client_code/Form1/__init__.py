@@ -1,9 +1,9 @@
-from ._anvil_designer import HOMEPAGETemplate
+from ._anvil_designer import Form1Template
 from anvil import *
 import anvil.server
 
 
-class HOMEPAGE(HOMEPAGETemplate):
+class Form1(Form1Template):
   def __init__(self, **properties):
     # Set Form properties and Data Bindings.
     self.init_components(**properties)
@@ -42,11 +42,11 @@ class HOMEPAGE(HOMEPAGETemplate):
     print(anvil.server.call('ping'))
     pass
 
-  def part1_click(self, **event_args):
+  def app2part1_click(self, **event_args):
     """This method is called when the button is clicked"""
-    open_form('Form3')
+    open_form('Approach21')
 
-  def part2_click(self, **event_args):
+  def app2part2_click(self, **event_args):
     """This method is called when the button is clicked"""
-    open_form('Form4')
+    open_form('Approach22')
 

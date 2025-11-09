@@ -14,3 +14,7 @@ class Approach21(Approach21Template):
   def form_refreshing_data_bindings(self, **event_args):
     """This method is called when refresh_data_bindings is called"""
     pass
+
+  def returntohome_click(self, **event_args):
+    """This method is called when the button is clicked"""
+    open_form('Form1')

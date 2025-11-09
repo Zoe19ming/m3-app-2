@@ -10,8 +10,13 @@ components:
       Approach 2
       Part 1. Brain Region Atrophy Analysis
   type: Label
+- event_bindings: {click: returntohome_click}
+  layout_properties: {grid_position: 'MBKIZZ,BZGLXP'}
+  name: returntohome
+  properties: {background: 'theme:Primary Container', text: Home}
+  type: Button
 - layout_properties: {grid_position: 'LIZBEW,PHBUJN'}
-  name: label_1
+  name: text1
   properties: {font_size: 18, text: Please upload brain structural data.}
   type: Label
 - data_bindings:
@@ -20,6 +25,10 @@ components:
   name: file_loader_1
   properties: {background: 'theme:Primary Container', text: 'Upload .csv file here '}
   type: FileLoader
+- layout_properties: {grid_position: 'KWBEFX,TLMCNC'}
+  name: analysis
+  properties: {background: '#B9DBF4', icon: 'fa:bar-chart', text: Analysis}
+  type: Button
 - layout_properties: {grid_position: 'JVTAOZ,NCDLRA'}
   name: results
   properties: {bold: false, font_size: 18, text: 'Results:'}
@@ -34,5 +43,6 @@ components:
   type: Image
 container:
   event_bindings: {refreshing_data_bindings: form_refreshing_data_bindings}
+  properties: {col_widths: '{"APPKGC":45,"BZGLXP":15}'}
   type: ColumnPanel
 is_package: true
