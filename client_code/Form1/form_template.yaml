@@ -7,8 +7,7 @@ components:
     role: headline
     spacing:
       padding: [null, 0, null, null]
-    text: |
-      Multimodal Analysis of Diagnosis and Prognosis in Type 2 Diabetes
+    text: "Multimodal Analysis of Diagnosis and Prognosis \nin Type 2 Diabetes\n"
   type: Label
 - layout_properties: {slot: nav-right}
   name: Name
@@ -51,12 +50,17 @@ components:
         foreground: theme:Primary
         icon: fa:angle-double-right
         role: [title, headline]
-        text: 'Approach 2:'
+        text: 'Approach 2: MRI data'
       type: Label
-    - event_bindings: {click: button_app2_click}
+    - event_bindings: {click: part1_click}
       layout_properties: {}
-      name: button_app2
-      properties: {text: Jump}
+      name: part1
+      properties: {text: Part 1. Brain Region Atrophy Analysis}
+      type: Button
+    - event_bindings: {click: part2_click}
+      layout_properties: {}
+      name: part2
+      properties: {text: Part 2： Predicting Brain Region Atrophy from Diabetes}
       type: Button
     - components:
       - layout_properties: {}
