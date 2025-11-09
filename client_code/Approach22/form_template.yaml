@@ -1,0 +1,37 @@
+components:
+- components:
+  - layout_properties: {grid_position: 'JGHYRH,UTSJQN'}
+    name: label_1
+    properties:
+      align: left
+      bold: true
+      font_size: 22
+      role: title
+      text: |-
+        Approach 2
+        Part 2： Predicting Brain Region Atrophy from Diabetes
+    type: Label
+  - layout_properties: {grid_position: 'PQASDM,CVDRNO'}
+    name: label_2
+    properties: {font_size: 18, text: Please upload your data.}
+    type: Label
+  - layout_properties: {grid_position: 'WYYWEG,LDECIX'}
+    name: file_loader_1
+    properties: {background: 'theme:Primary Container', text: Upload .csv here}
+    type: FileLoader
+  - layout_properties: {grid_position: 'JMELQR,SIMPJT'}
+    name: label_3
+    properties: {font_size: 18, text: 'Results:'}
+    type: Label
+  layout_properties: {slot: default}
+  name: content_panel
+  properties: {}
+  type: ColumnPanel
+- layout_properties: {slot: nav-right}
+  name: navbar_links
+  properties: {}
+  type: FlowPanel
+container:
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate
+is_package: true

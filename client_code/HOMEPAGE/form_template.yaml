@@ -3,6 +3,7 @@ components:
   name: Title
   properties:
     align: left
+    bold: true
     foreground: theme:Primary
     role: headline
     spacing:
